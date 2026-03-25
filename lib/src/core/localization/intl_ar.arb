@@ -1,0 +1,26 @@
+{
+  "@@locale": "ar",
+  "appTitle": "مواقيت الصلاة",
+  "appSubtitle": "جدول يومي بسيط لمدينة دكا",
+  "dailyPrayerTimes": "مواقيت الصلاة اليومية",
+  "moreTimings": "أوقات إضافية",
+  "gregorian": "الميلادي",
+  "hijri": "الهجري",
+  "timezone": "المنطقة الزمنية",
+  "method": "الطريقة",
+  "loadingPrayerTimes": "جار تحميل مواقيت الصلاة...",
+  "unableToLoadPrayerTimes": "تعذر تحميل مواقيت الصلاة",
+  "tryAgain": "حاول مرة أخرى",
+  "refresh": "تحديث",
+  "locationLabel": "دكا",
+  "language": "اللغة",
+  "english": "الإنجليزية",
+  "bangla": "البنغالية",
+  "arabic": "العربية",
+  "apiSourceMessage": "مواقيت الصلاة من واجهة Aladhan API لمدينة {location}.",
+  "@apiSourceMessage": {
+    "placeholders": {
+      "location": {}
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "@@locale": "en",
+  "appTitle": "Prayer Time",
+  "appSubtitle": "Simple daily schedule for Dhaka",
+  "dailyPrayerTimes": "Daily Prayer Times",
+  "moreTimings": "More Timings",
+  "gregorian": "Gregorian",
+  "hijri": "Hijri",
+  "timezone": "Timezone",
+  "method": "Method",
+  "loadingPrayerTimes": "Loading prayer times...",
+  "unableToLoadPrayerTimes": "Unable to load prayer times",
+  "tryAgain": "Try Again",
+  "refresh": "Refresh",
+  "locationLabel": "Dhaka",
+  "language": "Language",
+  "english": "English",
+  "bangla": "Bangla",
+  "arabic": "Arabic",
+  "apiSourceMessage": "Prayer timings from the Aladhan API for {location}.",
+  "@apiSourceMessage": {
+    "placeholders": {
+      "location": {}
+    }
+  }
+}

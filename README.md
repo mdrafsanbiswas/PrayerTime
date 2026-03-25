@@ -1,16 +1,33 @@
-# prayer_time
+# Prayer Time
 
-A new Flutter project.
+Prayer Time is a single-page Flutter app that displays daily prayer timings
+from the Aladhan API. The app is structured using a layered clean architecture
+with `core`, `domain`, `data`, and `presentation` modules under `lib/src/`.
 
-## Getting Started
+## Stack
 
-This project is a starting point for a Flutter application.
+- Riverpod for dependency injection and state
+- go_router for navigation
+- Dio + Retrofit for network access
+- SharedPreferences for lightweight persistence
+- Flutter localization for English, Bangla, and Arabic
 
-A few resources to get you started if this is your first Flutter project:
+## Source layout
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```text
+lib/src/
+├── core/
+├── data/
+├── domain/
+└── presentation/
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Code generation
+
+After changing Riverpod annotations, Retrofit contracts, or localization files,
+run:
+
+```bash
+flutter gen-l10n
+dart run build_runner build --delete-conflicting-outputs
+```

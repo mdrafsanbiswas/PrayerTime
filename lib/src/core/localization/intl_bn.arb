@@ -1,0 +1,26 @@
+{
+  "@@locale": "bn",
+  "appTitle": "নামাজের সময়",
+  "appSubtitle": "ঢাকার জন্য সহজ দৈনিক সময়সূচি",
+  "dailyPrayerTimes": "দৈনিক নামাজের সময়",
+  "moreTimings": "অতিরিক্ত সময়সূচি",
+  "gregorian": "ইংরেজি তারিখ",
+  "hijri": "হিজরি",
+  "timezone": "টাইমজোন",
+  "method": "পদ্ধতি",
+  "loadingPrayerTimes": "নামাজের সময় লোড হচ্ছে...",
+  "unableToLoadPrayerTimes": "নামাজের সময় লোড করা যায়নি",
+  "tryAgain": "আবার চেষ্টা করুন",
+  "refresh": "রিফ্রেশ",
+  "locationLabel": "ঢাকা",
+  "language": "ভাষা",
+  "english": "ইংরেজি",
+  "bangla": "বাংলা",
+  "arabic": "আরবি",
+  "apiSourceMessage": "{location} এর জন্য Aladhan API থেকে নামাজের সময়।",
+  "@apiSourceMessage": {
+    "placeholders": {
+      "location": {}
+    }
+  }
+}
